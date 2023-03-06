@@ -8,6 +8,8 @@
 
 ![vervoerregio-amsterdam-logo-voor-github](https://user-images.githubusercontent.com/112861160/223137738-4dc82176-615d-4df3-89d7-f246fcd74a9d.svg)
 
+Hier komt de link van de website
+
 ## Week 1
 ### maandag
 Hier komt de text/linkjes voor maandag
