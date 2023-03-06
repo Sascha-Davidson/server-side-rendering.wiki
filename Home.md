@@ -10,6 +10,16 @@
 
 Hier komt de link van de website
 
+## De studenten die aan deze opdracht gaan werken zijn: 
+* Luuk
+* Oliver
+* Rick
+* Daan
+* Amir
+* [Wesley](https://github.com/WesleySchorel)
+* [Tom](https://github.com/tom-2810)
+* [Sascha](https://github.com/sascha-davidson)
+
 ## Week 1
 ### maandag
 * [het begin van een nieuwe project](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#het-begin-van-een-nieuwe-project)
