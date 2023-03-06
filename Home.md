@@ -1,4 +1,4 @@
-
+# Vervoerregio Amsterdam
 
 [Analyseren🔍](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D) - 
 [Ontwerpen 🎨](https://github.com/Sascha-davidson/server-side-rendering/wiki/2-Ontwerpen-%F0%9F%8E%A8) - 
@@ -6,23 +6,36 @@
 [Integreren 🖊️](https://github.com/Sascha-davidson/server-side-rendering/wiki/4-Integreren-%F0%9F%96%8A%EF%B8%8F) - 
 [Testen🧪](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA)
 
+![vervoerregio-amsterdam-logo-voor-github](https://user-images.githubusercontent.com/112861160/223137738-4dc82176-615d-4df3-89d7-f246fcd74a9d.svg)
+
 ## Week 1
 ### maandag
+Hier komt de text/linkjes voor maandag
+
 ### dinsdag
+Hier komt de text/linkjes voor dinsdag
+
 ### woensdag
+Hier komt de text/linkjes voor woensdag
+
 ### donderdag
+Hier komt de text/linkjes voor donderdag
+
 ### vrijdag
+Hier komt de text/linkjes voor vrijdag
 
 ## Week 2
 ### maandag
-### dinsdag
-### woensdag
-### donderdag
-### vrijdag
+Hier komt de text/linkjes voor maandag
 
-## Week 3
-### maandag
 ### dinsdag
+Hier komt de text/linkjes voor dinsdag
+
 ### woensdag
+Hier komt de text/linkjes voor woensdag
+
 ### donderdag
+Hier komt de text/linkjes voor donderdag
+
 ### vrijdag
+Hier komt de text/linkjes voor vrijdag
