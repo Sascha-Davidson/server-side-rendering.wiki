@@ -13,7 +13,7 @@ Hier komt de link van de website
 ## Week 1
 ### maandag
 * [het begin van een nieuwe project](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#het-begin-van-een-nieuwe-project)
-* [het begin van een nieuwe project](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#de-briefing)
+* [De briefing](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#de-briefing)
 
 ### dinsdag
 Hier komt de text/linkjes voor dinsdag
