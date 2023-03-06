@@ -19,10 +19,10 @@ Hier komt de link van de website
 * [Krijn Hoetmer](https://github.com/krijnhoetmer)
 
 ### Studenten
-* Luuk
+* [Luuk](https://github.com/luukbrauckmann)
 * Oliver
-* Rick
-* Daan
+* [Rick](https://github.com/RickVellingaa)
+* [Daan](https://github.com/DaanCarst)
 * [Amir](https://github.com/amirdev98)
 * [Wesley](https://github.com/WesleySchorel)
 * [Tom](https://github.com/tom-2810)
