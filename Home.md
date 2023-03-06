@@ -13,7 +13,14 @@
 ### donderdag
 ### vrijdag
 
-## Week 1
+## Week 2
+### maandag
+### dinsdag
+### woensdag
+### donderdag
+### vrijdag
+
+## Week 3
 ### maandag
 ### dinsdag
 ### woensdag
