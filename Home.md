@@ -10,7 +10,15 @@
 
 Hier komt de link van de website
 
-## De studenten die aan deze opdracht gaan werken zijn: 
+## Teamleden
+### Product owner
+* Willeke Passmore
+* Judith Pambo
+ 
+### Coach
+* [Krijn Hoetmer](https://github.com/krijnhoetmer)
+
+### Studenten
 * Luuk
 * Oliver
 * Rick
