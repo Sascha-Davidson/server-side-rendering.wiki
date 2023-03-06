@@ -16,3 +16,5 @@ Tijden het bekijken van de user story waren we allemaal geneigd om naar ontwerp 
 <img width="844" alt="image" src="https://user-images.githubusercontent.com/112861160/223180002-5b9d022b-214a-4184-b415-8a129e5f6571.png">
 
 ## Wat gaan wij maken
+
+## Debriefing
