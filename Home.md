@@ -34,6 +34,7 @@ Hier komt de link van de website
 * [het begin van een nieuwe project](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#het-begin-van-een-nieuwe-project)
 * [De briefing](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#de-briefing)
 * [User story](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#user-story)
+* [wat gaan wij maken](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#wat-gaan-wij-maken)
 
 ### dinsdag
 Hier komt de text/linkjes voor dinsdag
