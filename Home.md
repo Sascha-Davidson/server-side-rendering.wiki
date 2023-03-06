@@ -23,7 +23,7 @@ Hier komt de link van de website
 * Oliver
 * Rick
 * Daan
-* Amir
+* [Amir](https://github.com/amirdev98)
 * [Wesley](https://github.com/WesleySchorel)
 * [Tom](https://github.com/tom-2810)
 * [Sascha](https://github.com/sascha-davidson)
