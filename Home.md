@@ -28,6 +28,7 @@ Hier komt de link van de website
 * [Tom](https://github.com/tom-2810)
 * [Sascha](https://github.com/sascha-davidson)
 
+# Mijn agenda
 ## Week 1
 ### maandag
 * [het begin van een nieuwe project](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#het-begin-van-een-nieuwe-project)
