@@ -22,7 +22,7 @@ Hier komt de link van de website
 
 ### Studenten
 * [Luuk](https://github.com/luukbrauckmann)
-* Oliver
+* [Oliver](https://github.com/oliversipho)
 * [Rick](https://github.com/RickVellingaa)
 * [Daan](https://github.com/DaanCarst)
 * [Amir](https://github.com/amirdev98)
