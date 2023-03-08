@@ -20,4 +20,4 @@ Tijden het bekijken van de user story waren we allemaal geneigd om naar ontwerp 
 ## Debriefing
 Dit is de debriefing die ik heb geschreven. Ik ga morgen (woensdag) controleren met mijn mede student of deze debriefing goed is om te versturen of dat er nog dingen moeten worden aangepast.
 
-![vervoerregio-amsterdam-debriefing](https://user-images.githubusercontent.com/112861160/223684019-f64a1e5c-8678-4545-a7ae-b1fe2f3be169.png)
+![vervoerregio-amsterdam-debriefing](https://user-images.githubusercontent.com/112861160/223684680-e82d025a-bd63-4463-b4e6-b61cb2116c33.png)
