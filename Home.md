@@ -40,7 +40,7 @@ Hier komt de link van de website
 * [Debriefing](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#debriefing)
 
 ### woensdag
-Hier komt de text/linkjes voor woensdag
+* [Debriefing](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#debriefing-aanpassing-woensdag)
 
 ### donderdag
 Hier komt de text/linkjes voor donderdag
