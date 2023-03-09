@@ -37,6 +37,8 @@ Hier komt de link van de website
 * [wat gaan wij maken](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#wat-gaan-wij-maken)
 
 ### dinsdag
+Ik heb vandaag niet veel gedaan. Ik heb nu niet echt motivatie.
+
 * [Debriefing](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#debriefing)
 
 ### woensdag
