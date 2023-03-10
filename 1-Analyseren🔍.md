@@ -24,3 +24,6 @@ Dit is de debriefing die ik heb geschreven. Ik ga morgen (woensdag) controleren 
 
 ## Debriefing aanpassing (woensdag)
 ![vervoerregio-amsterdam-debriefing-2](https://user-images.githubusercontent.com/112861160/223691560-0cd2db6a-0aae-48a3-a6d7-537a5d01c93c.png)
+
+## best praktisch analyseren
+een sketchnote maken tijden een briefing. Het maken van notaties en schetsen tijden de briefing van de klant. Deze notities kan je meenemen in je debriefing.
