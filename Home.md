@@ -48,11 +48,11 @@ Ik heb vandaag niet veel gedaan. Ik heb nu niet echt motivatie.
 Hier komt de text/linkjes voor donderdag
 
 ### vrijdag
-[Best praktisch Analyseren](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-analyseren)
-[Best praktisch ontwerpen](https://github.com/Sascha-davidson/server-side-rendering/wiki/2-Ontwerpen-%F0%9F%8E%A8#best-practisch-ontwerpen)
-[Best praktisch Integreren](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-bouwen)
-[Best praktisch testen](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-integreren)
-[Best praktisch testen](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-testen)
+* [Best praktisch analyseren](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-analyseren)
+* [Best praktisch ontwerpen](https://github.com/Sascha-davidson/server-side-rendering/wiki/2-Ontwerpen-%F0%9F%8E%A8#best-practisch-ontwerpen)
+* [Best praktisch bouwen](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-bouwen)
+* [Best praktisch integreren](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-integreren)
+* [Best praktisch testen](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-testen)
 
 
 ## Week 2
