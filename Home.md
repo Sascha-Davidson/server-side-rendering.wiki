@@ -48,12 +48,14 @@ Ik heb vandaag niet veel gedaan. Ik heb nu niet echt motivatie.
 Hier komt de text/linkjes voor donderdag
 
 ### vrijdag
+Vandaag maken we twee opdrachten voor de code review. 1 is maak een lijst met best praktisch en de tweede is een code review van een klasgenoot waar je iets van kan leren. Hieronder zie je de lijst met best praktisch voor elke dlc.
 * [Best praktisch analyseren](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-analyseren)
 * [Best praktisch ontwerpen](https://github.com/Sascha-davidson/server-side-rendering/wiki/2-Ontwerpen-%F0%9F%8E%A8#best-practisch-ontwerpen)
 * [Best praktisch bouwen](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-bouwen)
 * [Best praktisch integreren](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-integreren)
 * [Best praktisch testen](https://github.com/Sascha-davidson/server-side-rendering/wiki/5-Testen%F0%9F%A7%AA#best-praktisch-testen)
 
+Ik wilde dat [Luuk](https://github.com/luukbrauckmann) mijn code review, maar hij is vandaag niet op school. Ik ga hem een bericht steuren of hij alsnog mijn code wilt reviewen, maar voor vandaag zoek ik iemand anders.
 
 ## Week 2
 ### maandag
