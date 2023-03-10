@@ -43,9 +43,14 @@ Ik heb vandaag niet veel gedaan. Ik heb nu niet echt motivatie.
 
 ### woensdag
 * [Debriefing aanpassing (woensdag)](https://github.com/Sascha-davidson/server-side-rendering/wiki/1-Analyseren%F0%9F%94%8D#debriefing-aanpassing-woensdag)
+* [Nieuwe document maken](https://github.com/Sascha-davidson/server-side-rendering/wiki/3-Bouwen%F0%9F%8F%97%EF%B8%8F#nieuwe-document-maken)
+* [Mijn bouw ervaring](https://github.com/Sascha-davidson/server-side-rendering/wiki/3-Bouwen%F0%9F%8F%97%EF%B8%8F#mijn-bouw-ervaring)
 
 ### donderdag
-Hier komt de text/linkjes voor donderdag
+Vandaag heb ik ook gewerkt aan "Mijn bouw ervaring"
+* [Mijn bouw ervaring](https://github.com/Sascha-davidson/server-side-rendering/wiki/3-Bouwen%F0%9F%8F%97%EF%B8%8F#mijn-bouw-ervaring)
+* [vervolgpagina](https://github.com/Sascha-davidson/server-side-rendering/wiki/3-Bouwen%F0%9F%8F%97%EF%B8%8F#vervolgpagina)
+* [active nav item](https://github.com/Sascha-davidson/server-side-rendering/wiki/3-Bouwen%F0%9F%8F%97%EF%B8%8F#active-nav-item)
 
 ### vrijdag
 Vandaag maken we twee opdrachten voor de code review. 1 is maak een lijst met best praktisch en de tweede is een code review van een klasgenoot waar je iets van kan leren. Hieronder zie je de lijst met best praktisch voor elke dlc.
