@@ -52,7 +52,7 @@ Vandaag heb ik ook gewerkt aan "Mijn bouw ervaring"
 * [Mijn bouw ervaring](https://github.com/Sascha-davidson/server-side-rendering/wiki/3-Bouwen%F0%9F%8F%97%EF%B8%8F#mijn-bouw-ervaring)
 * [vervolgpagina](https://github.com/Sascha-davidson/server-side-rendering/wiki/3-Bouwen%F0%9F%8F%97%EF%B8%8F#vervolgpagina)
 * [active nav item](https://github.com/Sascha-davidson/server-side-rendering/wiki/3-Bouwen%F0%9F%8F%97%EF%B8%8F#active-nav-item)
-[website online zeten](https://github.com/Sascha-davidson/server-side-rendering/wiki/4-Integreren-%F0%9F%96%8A%EF%B8%8F#website-online-zeten)
+* [website online zeten](https://github.com/Sascha-davidson/server-side-rendering/wiki/4-Integreren-%F0%9F%96%8A%EF%B8%8F#website-online-zeten)
 
 ### vrijdag
 Vandaag maken we twee opdrachten voor de code review. 1 is maak een lijst met best praktisch en de tweede is een code review van een klasgenoot waar je iets van kan leren. Hieronder zie je de lijst met best praktisch voor elke dlc.
