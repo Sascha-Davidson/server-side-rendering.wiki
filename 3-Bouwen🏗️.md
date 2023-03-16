@@ -10,6 +10,7 @@ Ik heb ook dingen van mijn ontwerp aangepast. Ik heb bijvoorbeeld all mijn `px` 
 Een ander ding dat ik veranderd heb ik we waardes in mijn header. Ik wilde het dunner hebben zo ik heb de waardes aangepast en mee zitten spellen. Ook heb ik er een variable van gemaakt omdat het op meerdere plekken de waarden er bij of er afgeteld moet worden. Dit heb ik gedaan om snel de waardes te veranderen en als ik het aanpas ik het niet overal moet zoeken om het te laten werken.
 
 ## Vervolgpagina
+Ik heb een route aangemaakt om te te kunnen navigeren tussen pagina's
 
 ## active nav item
 
