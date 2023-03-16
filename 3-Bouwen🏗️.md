@@ -9,7 +9,7 @@ Ik heb ook dingen van mijn ontwerp aangepast. Ik heb bijvoorbeeld all mijn `px` 
 
 Een ander ding dat ik veranderd heb ik we waardes in mijn header. Ik wilde het dunner hebben zo ik heb de waardes aangepast en mee zitten spellen. Ook heb ik er een variable van gemaakt omdat het op meerdere plekken de waarden er bij of er afgeteld moet worden. Dit heb ik gedaan om snel de waardes te veranderen en als ik het aanpas ik het niet overal moet zoeken om het te laten werken.
 
-## ## Mijn JS
+## Mijn JS
 Ik heb een route aangemaakt om te te kunnen navigeren tussen pagina's. Tijdens het laden van deze pagina's laat ik ze active en de api mee laden. Ik kies voor nu ervoor om de api alleen in de toolboard in te laden omdat dat ik het alleen daar nu gebruik. Ik geef ook een active state mee, deze zorgt er voor dat mijn nav items active zijn als je op de juiste pagina bent.
 
 ### JS bestend
