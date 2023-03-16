@@ -102,6 +102,3 @@ De api is nog niet hellemaal goed ingevuld zo ik heb voor nu nog niet alles er i
         </main>
 
 ```
-
-## best praktisch bouwen
-Het gebruik van `em`. Dit is handig om voor de responsieve/styling in de `@media`
