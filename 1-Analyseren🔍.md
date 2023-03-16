@@ -26,6 +26,3 @@ Dit is de debriefing die ik heb geschreven. Ik ga morgen (woensdag) controleren 
 Ik heb mijn debriefing aan de andere studenten van vervoerregio laten zien en gevraagd of hun nog feedback er op hebben. De debriefing hieronder is de debriefing waar ik de feedback in heb verwerkt.
 
 ![vervoerregio-amsterdam-debriefing-2](https://user-images.githubusercontent.com/112861160/223691560-0cd2db6a-0aae-48a3-a6d7-537a5d01c93c.png)
-
-## best praktisch analyseren
-een sketchnote maken tijden een briefing. Het maken van notaties en schetsen tijden de briefing van de klant. Deze notities kan je meenemen in je debriefing.
