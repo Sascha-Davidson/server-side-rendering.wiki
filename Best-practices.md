@@ -3,3 +3,6 @@ een sketchnote maken tijden een briefing. Het maken van notaties en schetsen tij
 
 ## best practisch ontwerpen
 een breakdown schets maken. Dit is handig om de structuur, code en elementen die je moet gebruiken te plaatsen.
+
+## best praktisch bouwen
+Het gebruik van `em`. Dit is handig om voor de responsieve/styling in de `@media`
