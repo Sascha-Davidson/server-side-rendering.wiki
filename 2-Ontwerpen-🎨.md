@@ -45,7 +45,7 @@ Vervolgens heb ik toch besloten om het met url te doen, omdat als er een partner
 
 ## Wat ik nu ga maken
 
-Ik heb gekeken naar wat er in de api zit en hoe de klant het wild, Ik denk dat de duidelijkste design is als je een `details` in een `details` zet. Hiervoor heb ik schetsen gemaakt om te kijken hoe dit er uit ziet.
+Ik heb gekeken naar wat er in de api zit en hoe de klant het wild, Ik denk dat de duidelijkste design is als je een `details` in een `details` zet. Hiervoor heb ik schetsen gemaakt om te kijken hoe dit er uit ziet. Ik weet dat een details stylen lastig is zo ik moet even kijken hoe mooi het is.
 ```js
 <details> 
   <summary>
