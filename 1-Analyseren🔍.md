@@ -22,7 +22,9 @@ Dit is de debriefing die ik heb geschreven. Ik ga morgen (woensdag) controleren 
 
 ![vervoerregio-amsterdam-debriefing](https://user-images.githubusercontent.com/112861160/223684680-e82d025a-bd63-4463-b4e6-b61cb2116c33.png)
 
-## Debriefing aanpassing (woensdag)
+## Debriefing verbetering
+Ik heb mijn debriefing aan de andere studenten van vervoerregio laten zien en gevraagd of hun nog feedback er op hebben. De debriefing hieronder is de debriefing waar ik de feedback in heb verwerkt.
+
 ![vervoerregio-amsterdam-debriefing-2](https://user-images.githubusercontent.com/112861160/223691560-0cd2db6a-0aae-48a3-a6d7-537a5d01c93c.png)
 
 ## best praktisch analyseren
