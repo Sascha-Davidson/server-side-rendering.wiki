@@ -6,3 +6,6 @@ een breakdown schets maken. Dit is handig om de structuur, code en elementen die
 
 ## best praktisch bouwen
 Het gebruik van `em`. Dit is handig om voor de responsieve/styling in de `@media`
+
+## best praktisch Integreren 
+Dat de issues worden aangezet. Als je de mian branch forkt ga dan meteen issues aanzetten zodat mensen meteen feedback kunnen geven.
