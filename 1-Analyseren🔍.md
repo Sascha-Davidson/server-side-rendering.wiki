@@ -5,6 +5,8 @@ Bij het ochtend gesprek kregen we uitleg over de planning van de aankomende weke
 Bij de briefing gingen we met de opdracht gever in miro naar bestaande ontwerpen kijken wat ze mooi vonden en wat goed is zodat we daar verder in kunnen werken. De opdracht gever vond de website van [mijzelf](https://github.com/Sascha-davidson), [Tom](https://github.com/tom-2810) & [Wesley](https://github.com/WesleySchorel) mooi en wilde dat de nieuwe studenten die wij bij deze opdracht zijn gekomen bij onze website voor inspiratie te kijken. In onze miro bestand kom je foto's tegen van onze website. Bij de briefing gingen we ook praten over wat er nu in de api staat en wat er nog ontbreekt in de api. Bij het bespreken wat er in de website moet kommen te staan kwam er een leuke debat over toegankelijkheid. Het is niet zward/wit maar het is grijs. Voor deze opdracht is het belangrijk dat wij kijken wat de user story is en of de api moet worden aangepast om deze user story's te behalen.
 
 ### Miro board
+https://miro.com/app/board/uXjVPhXSEn0=/
+
 <img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/223176332-2c101466-3d95-4391-986c-e2b181e3b21b.png">
 
 ### Studentenwerk semester 1
